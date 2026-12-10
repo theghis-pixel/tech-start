@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+}
+
+.brand-accent {
+  color: #72a7ff;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, #102c61 0%, #1769d2 100%);
+}
+
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+.hero-label,
+.section-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.hero-label {
+  color: #c6dcff;
+}
+
+.hero-description {
+  max-width: 650px;
+  color: #e5efff;
+}
+
+.services-section {
+  background: #f6f8fc;
+}
+
+.section-eyebrow {
+  color: #1769d2;
+}
+
+.section-intro {
+  max-width: 540px;
+}
+
+.service-card {
+  border-radius: 16px;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2rem rgba(20, 45, 90, 0.12) !important;
+}
+
+.service-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #e8f1ff;
+  color: #1769d2;
+  font-weight: 700;
+}
+
+.footer-section {
+  background: #111827;
+}
+
+.footer-brand {
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 576px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+}
